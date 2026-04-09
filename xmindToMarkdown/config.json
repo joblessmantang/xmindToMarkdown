@@ -1,0 +1,28 @@
+{
+  "image_upload": {
+    "enabled": true,
+    "provider": "smms",
+    "smms_token": "",
+    "imgur_client_id": "",
+    "github_token": "",
+    "github_repo": ""
+  },
+  "output": {
+    "format": "standard",
+    "include_images": true,
+    "image_prefix": "images/",
+    "local_image_folder": "./images"
+  },
+  "batch": {
+    "input_folder": "./input",
+    "output_folder": "./output",
+    "recursive": false,
+    "file_pattern": "*.xmind"
+  },
+  "markdown": {
+    "heading_style": "atx",
+    "bullet_marker": "-",
+    "include_timestamps": true,
+    "include_metadata": true
+  }
+}
